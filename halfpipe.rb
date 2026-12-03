@@ -1,9 +1,9 @@
 class Halfpipe < Formula
   desc "halfpipe cli"
   homepage "https://github.com/springernature/halfpipe"
-  version "3.253.1"
+  version "3.253.2"
   url "https://github.com/springernature/halfpipe/releases/download/#{version}/halfpipe_darwin_#{version}"
-  sha256 "3a5be343b8402907f66a36f6cf7b8dd9a0751c5826e285092f9a4384cedea8e8"
+  sha256 "d86edb530e7b74ff47672c2150184d8875d4ad9c3e42163bc17fe7bbb3a74ab2"
 
   def install
     mv "halfpipe_darwin_#{version}", "halfpipe"
